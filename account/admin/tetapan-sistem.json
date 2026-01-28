@@ -1,0 +1,11 @@
+{
+    "maintenance_mode": false,
+    "system_name": "myBANTUAN",
+    "fiscal_year": "2025",
+    "session_timeout": "15",
+    "max_login_attempts": "3",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": "465",
+    "smtp_email": "mybantuan.hotline@gmail.com",
+    "smtp_password": "yocv cfcy aekg xokj"
+}
