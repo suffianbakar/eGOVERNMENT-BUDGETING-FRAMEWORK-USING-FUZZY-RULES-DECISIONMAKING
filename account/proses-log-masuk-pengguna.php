@@ -2,7 +2,7 @@
 session_start();
 include '../includes/db_connect.php'; 
 
-// ambil data dari form
+// take data from form
 $ic_num       = $_POST['ic_num'] ?? $_POST['noKadPengenalan'] ?? $_SESSION['temp_applicant_ic'] ?? '';
 $password_raw = $_POST['password'] ?? $_POST['kata_laluan'] ?? '';
 

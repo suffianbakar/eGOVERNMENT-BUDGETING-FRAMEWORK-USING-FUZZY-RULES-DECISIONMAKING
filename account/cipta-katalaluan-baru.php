@@ -3,8 +3,7 @@
 $token = isset($_GET['token']) ? htmlspecialchars($_GET['token']) : '';
 $is_token_valid = false;
 
-// token validation logic (example: check against database or predefined value)
-// for demonstration, we assume a simple check
+// token validation logic 
 if ($token === '12345ABCDE') {
     $is_token_valid = true;
 }

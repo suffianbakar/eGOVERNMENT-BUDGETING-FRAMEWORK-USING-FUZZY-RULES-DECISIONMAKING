@@ -49,8 +49,7 @@ if (!$result || mysqli_num_rows($result) === 0) {
 }
 
 $staff = mysqli_fetch_assoc($result);
-$db_password = $staff['staff_password']; // take password from DB
-// Tutup statement SELECT
+$db_password = $staff['staff_password']; 
 mysqli_stmt_close($stmt);
 
 
